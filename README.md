@@ -1,4 +1,4 @@
-# 🚀 LeetCode Clone - Frontend
+# 🚀 CodeArena - Frontend
 
 A modern, full-stack online coding platform inspired by **LeetCode**, built using **React**, **Redux Toolkit**, and **Tailwind CSS**. The platform enables users to solve coding problems, submit solutions in multiple programming languages, track their progress, and receive AI-powered coding assistance.
 
